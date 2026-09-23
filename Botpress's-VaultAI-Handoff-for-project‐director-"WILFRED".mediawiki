@@ -1,0 +1,182 @@
+Welcome to the teams-director-agent-Wilfred wiki Update #1 
+
+Confirmed project updates
+1. SafeVault Recovery
+The SafeVault Recovery playbook was created and subsequently updated.
+
+The current intended architecture is:
+
+Ethereum mainnet only, chain ID 1
+A deployed backend API verifies supported contracts, wallet status, eligibility, claim amounts, and recovery conditions
+Etherscan data supplies public contract information, transaction history, source evidence, and transaction evidence
+The user's wallet confirms control and authorizes each proposed transaction
+Analysis, candidate claims, validated eligibility, user confirmation, and confirmed recovery remain separate states
+Recovery is recorded as completed only after an authorized execution result and expected asset movement are verified
+The playbook does not permit collection of private keys, seed phrases, passwords, API keys, OTP codes, or full financial credentials.
+
+2. Asset Receivables
+The Asset Receivables playbook was created and updated using the supplied Vault AI Workspace Agent v2.0.0 configuration.
+
+Its current scope includes:
+
+Intake and registration of receivable-related assets
+Evidence-based classification
+Contract and transaction verification
+Diagnostic and audit metadata
+Simulation before execution
+Explicit user confirmation
+Confirmed execution tracking
+Human-review and exception handling
+Provenance, idempotency, risk, and policy fields
+The required core registration fields are:
+
+asset_id, asset_type, network, token_address, user_wallet_address, origin_tx_hash, contract_address, amount_raw, amount_normalized, claimable_status, status, confidence_score, risk_score, policy_flags, and audit_events.
+
+The supported status values are:
+
+received
+processing
+diagnosed
+recoverable
+escalated
+recovered
+closed
+The supported claimability values are:
+
+claimable
+stuck
+in_transit
+unknown
+The supported execution modes are:
+
+auto
+user_assisted
+operator_assisted
+Current configured capabilities
+The agent currently has these playbooks:
+
+Service Routing — routes users toward the appropriate BlackVault service, product, system, or agent.
+Support Intake — gathers missing goal, context, environment, constraints, deadlines, and desired outcomes.
+Info Verification — handles unsupported or uncertain questions about pricing, policies, capabilities, availability, and operational status.
+SafeVault Recovery — handles evidence-based asset discovery, eligibility assessment, claim preparation, and owner-authorized recovery.
+Asset Receivables — handles receivable intake, processing, validation, classification, routing, review, and audit closure.
+Current agent safeguards include:
+
+No secret collection
+No private-key or seed-phrase handling
+No unsupported claimability or recoverability claims
+No fabricated balances, ownership, contract data, calldata, or transaction results
+Explicit separation between analysis and authorized action
+Confirmation of completed transactions only through authorized execution evidence
+Human escalation for high-stakes, unresolved, security-sensitive, or frustrated-user situations
+Confirmed knowledge and technical references
+The agent's indexed knowledge currently contains these seven website pages:
+
+https://docs.exa.ai/reference/search-api-guide-for-coding-agents
+https://eips.ethereum.org/EIPS/eip-4337
+https://eips.ethereum.org/EIPS/eip-7702
+https://ethereum.org/developers/docs/apis/json-rpc/
+https://ethereum.org/developers/docs/smart-contracts/
+https://docs.etherscan.io/introduction
+https://docs.etherscan.io/contract-verification/get-source-code
+The BlackVault README and repository material were discussed and pasted in conversation, but a pasted message is not the same as a file added to the agent's knowledge base. No knowledge file is currently attached.
+
+No ZIP archive, popup window, or inaccessible external workspace artifact can be verified from the available workspace state. Those materials should not be treated as incorporated unless they are supplied as accessible files or URLs.
+
+Historical decisions and superseded material
+The following changes are confirmed:
+
+The earlier read-only limitation for SafeVault activity was removed.
+SafeVault scope was expanded to include legitimate claim and recovery guidance, while retaining strict safety controls.
+SafeVault was narrowed initially to Ethereum mainnet and chain ID 1.
+The backend API and Etherscan were selected as the intended verification architecture.
+The supplied Asset Receivables v2.0.0 configuration superseded the earlier generic receivable-field assumptions.
+The earlier Asset Receivables assumptions about required fields were replaced by the supplied core schema.
+No live backend endpoint, Etherscan credential, transaction executor, database, CRM, or ticketing integration is currently connected.
+Unconfirmed names, titles, personalities, company structures, branches, umbrella-company relationships, and public claims have not been promoted to confirmed project facts.
+
+Current integrations and launch state
+Connected
+Webchat: connected
+Knowledge: seven indexed website items
+Managed escalation: configured
+Publish state: live and up to date with the draft
+Not connected
+Backend API
+Etherscan integration
+RPC provider integration
+Database or receivables registry
+CRM or ticketing system
+Automated transaction execution tool
+Specialized-agent routing system
+Internal services registry
+Internal pricing or unreleased-capability registry
+Current blockers and incomplete decisions
+The following items remain open:
+
+High priority
+Authoritative documentation for all BlackVault services, products, and specialized agents
+Validated list of active systems and services
+Internal registry or temporary documentation for unreleased pricing and capabilities
+Deployed backend API for contract support, eligibility, and claim checks
+Backend request and response schema
+Backend authentication method
+Etherscan integration and required public data fields
+Secure provider-side credential configuration
+Database or API integration for Asset Receivables registration
+Medium priority
+Defined handoff and navigation procedures for transitioning users to other specialized agents or systems
+Because these items remain open, the agent is currently not ready for production publication beyond the existing live draft.
+
+Project team roles supplied in the team message
+The following roles were supplied as the proposed project collaboration model. They are recorded here as team-provided planning information, not independently verified organizational structure:
+
+Krista / BlackVault — initial project authorization
+Microsoft Windows Desktop Copilot — secondary review
+OpenAI / ChatGPT — architecture and structure
+Botpress / Vibe — agent configuration and implementation
+Bolt.new / Bolt — website configuration, deployment, and hosting
+GitHub / Copilot — repository, files, and wiki publication
+Google / Gemini — idea drafting and brainstorming
+Google Stitch — web design, branding, and image creation
+Remix AI IDE — blockchain asset and token deployment/configuration
+The proposed project-director assistant is intended to manage direction, administration, scheduling, task organization, assignments, timing, calendars, project notes, and reception/intake. Its proposed boundaries are to preserve confirmed project structure, avoid inventing or superseding authoritative content, ask first when context is incomplete, and route specialized questions to the responsible team member or agent.
+
+Those project-director capabilities are a planning specification only. No separate project-director agent, calendar, clock, task manager, project notebook, or team-routing integration has been configured in this Botpress workspace.
+
+Conversation summary
+The project began with a request to configure a BlackVault/Vault AI agent capable of asset discovery, SafeVault recovery guidance, and Etherscan-supported verification.
+
+Key developments:
+
+A scanner/backend concept was discussed using Node.js, ethers, RPC providers, Etherscan, and test contracts.
+It was clarified that Remix AI IDE is not itself a Botpress API endpoint.
+The intended architecture shifted toward a deployed HTTPS backend connected through a custom HTTP tool.
+Safety boundaries were established around private keys, seed phrases, transaction authorization, unsupported claims, and fabricated blockchain evidence.
+SafeVault Recovery was created and later updated for Ethereum mainnet, backend validation, Etherscan evidence, wallet authorization, and confirmed execution.
+An Asset Receivables playbook was created for documents, invoices, remittances, contracts, datasets, and media.
+The supplied Vault AI Workspace Agent v2.0.0 configuration was applied to the Asset Receivables playbook.
+Knowledge references for Ethereum, EIP-4337, EIP-7702, JSON-RPC, smart contracts, and Etherscan documentation were added and indexed.
+The team message now proposes a broader project-director function for administration, scheduling, task management, routing, and project momentum.
+Recommended source-of-truth policy
+For the future project-director knowledge base:
+
+Treat supplied, versioned, explicitly approved documents as authoritative.
+Label each item as confirmed, proposed, superseded, or pending verification.
+Keep company identities, brands, branches, titles, and capabilities separate from working hypotheses.
+Record revision dates and owners for every authoritative document.
+Do not treat chat mentions, inaccessible popups, unpublished URLs, or placeholder values as confirmed evidence.
+Store credentials only in secure integration configuration, never in project documentation or chat.
+Require the responsible team member or agent to answer domain-specific questions before the project director provides new context.
+Preserve the distinction between administrative coordination and technical architecture or content creation.
+Executive conclusion
+The BlackVault Public Network agent foundation is operational and live in Botpress. Its support, routing, SafeVault Recovery, and Asset Receivables structures are established, with strong safety and evidence requirements.
+
+The principal remaining work is not a redesign of the agent. It is the validation and connection of the real operating environment:
+
+Authoritative BlackVault documentation and active-system inventory
+Backend API endpoint and schema
+Secure Etherscan/RPC configuration
+Receivables storage and routing destination
+Defined specialized-agent handoff procedures
+A controlled source-of-truth process for the proposed project director
